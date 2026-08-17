@@ -65,9 +65,8 @@ The basics of the Mod are done but I maybe implement some other missing Elements
 
  - 4x4 Concave/Convex Wall
  - 4x8 Concave/Convex Wall
- - Changes to the _16x8 Roll-Up Gate_
 
-For these changes/additions i need to get better with Blender and im kinda wanna do another Mod first before i return to this.
+Currently not sure if i want to add these, maybe future will tell.
 
 ### Contact Information
   - To report bugs or provide feedback my Discord Username is: `Azjaran`
